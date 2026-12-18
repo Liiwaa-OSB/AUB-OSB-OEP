@@ -1,5 +1,5 @@
 /* =============================================================================
-   joint-programs.css
+   joint-programs-v1.css
 
    THEMING: a program page sets ONLY these tokens, in a small <style> block in
    its own <head> (after this file). Nothing else here is program-specific.
@@ -484,7 +484,7 @@ body.nav-scrolled .nav-osb .osb-nav-item>a#executive-education-link {
     text-underline-offset: 6px;
 }
 
-.nav-osb-links .osb-dropdown li a#open-enrollment-programs {
+.nav-osb-links .osb-dropdown li a#joint-programs {
     color: var(--color-primary);
 }
 
